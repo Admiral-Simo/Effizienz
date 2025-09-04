@@ -1,0 +1,40 @@
+// src/app/auth/login/login.component.scss
+
+// This container centers the login card on the page
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; // Make it full-height
+  padding: 20px;
+}
+
+// Style the card itself
+mat-card {
+  max-width: 400px;
+  width: 100%;
+  padding: 20px;
+}
+
+// Use Flexbox for the card content
+mat-card-content {
+  display: flex;
+  flex-direction: column; // Stack items vertically
+  gap: 15px; // Adds space between all items
+}
+
+// Make form fields take up the full width
+mat-form-field {
+  width: 100%;
+}
+
+// Add a little margin to the top of the button
+button[mat-raised-button] {
+  margin-top: 10px;
+}
+
+// Style the links at the bottom
+.links {
+  text-align: center;
+  margin-top: 10px;
+}

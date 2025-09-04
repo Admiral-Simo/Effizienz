@@ -1,0 +1,35 @@
+// src/app/auth/register/register.component.scss
+
+// This container centers the register card on the page
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; // Add some padding for smaller screens
+  min-height: 100vh; // Ensure it takes at least the full screen height
+}
+
+// Style the card itself
+mat-card {
+  max-width: 400px;
+  width: 100%;
+  padding: 20px;
+}
+
+// Use Flexbox for the card content
+mat-card-content {
+  display: flex;
+  flex-direction: column; // Stack items vertically
+  gap: 15px; // Adds space between the form and the link
+}
+
+// Make form fields take up the full width
+mat-form-field {
+  width: 100%;
+}
+
+// Center the final link
+a[routerLink] {
+  text-align: center;
+  display: block; // Make the link a block to allow text-align
+}
